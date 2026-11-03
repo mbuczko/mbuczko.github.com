@@ -72,10 +72,10 @@
             
             <guid>https://blog.bitside.pl/posts/focus-mode/</guid>
             <description>&lt;p&gt;&lt;a href=&#34;https://github.com/larstvei/Focus&#34;&gt;Focus&lt;/a&gt; is a remarkable addition that enhances the Emacs experience, bringing joy to programmers.&lt;/p&gt;
-&lt;p&gt;Staring at numerous lines of code for eight hours a day can be quite tedious. While a readable font like Fira Code is often the go-to solution for improving readability, it doesn&amp;rsquo;t address the need for focus on a specific block of code. That&amp;rsquo;s where Focus shines—it dims the text outside the function currently highlighted by the cursor, effectively drawing the user&amp;rsquo;s attention to that particular code block.
+&lt;p&gt;Staring at numerous lines of code for eight hours a day can be quite tedious. While a readable font like Fira Code is often the go-to solution for improving readability, it doesn&amp;rsquo;t address the need for focus on a specific block of code. That&amp;rsquo;s where Focus shines - it dims the text outside the function currently highlighted by the cursor, effectively drawing the user&amp;rsquo;s attention to that particular code block.
 Try it out and keep calm while watching your code.&lt;/p&gt;</description>
             <content type="html"><![CDATA[<p><a href="https://github.com/larstvei/Focus">Focus</a> is a remarkable addition that enhances the Emacs experience, bringing joy to programmers.</p>
-<p>Staring at numerous lines of code for eight hours a day can be quite tedious. While a readable font like Fira Code is often the go-to solution for improving readability, it doesn&rsquo;t address the need for focus on a specific block of code. That&rsquo;s where Focus shines—it dims the text outside the function currently highlighted by the cursor, effectively drawing the user&rsquo;s attention to that particular code block.
+<p>Staring at numerous lines of code for eight hours a day can be quite tedious. While a readable font like Fira Code is often the go-to solution for improving readability, it doesn&rsquo;t address the need for focus on a specific block of code. That&rsquo;s where Focus shines - it dims the text outside the function currently highlighted by the cursor, effectively drawing the user&rsquo;s attention to that particular code block.
 Try it out and keep calm while watching your code.</p>
 ]]></content>
         </item>

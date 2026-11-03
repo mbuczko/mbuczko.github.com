@@ -10,7 +10,7 @@
 		
 		
 		
-			<lastBuildDate>Tue, 03 Nov 2026 19:18:23 +0100</lastBuildDate>
+			<lastBuildDate>Tue, 03 Nov 2026 19:28:28 +0100</lastBuildDate>
 		
 			<atom:link href="https://blog.bitside.pl/index.xml" rel="self" type="application/rss+xml" />
 			<item>
@@ -32,7 +32,7 @@
 				<link>https://blog.bitside.pl/posts/focus-mode/</link>
 				<pubDate>Sun, 16 Oct 2016 17:16:00 +0200</pubDate>
 				<guid>https://blog.bitside.pl/posts/focus-mode/</guid>
-				<description>&lt;p&gt;&lt;a href=&#34;https://github.com/larstvei/Focus&#34;&gt;Focus&lt;/a&gt; is a remarkable addition that enhances the Emacs experience, bringing joy to programmers.&lt;/p&gt;&#xA;&lt;p&gt;Staring at numerous lines of code for eight hours a day can be quite tedious. While a readable font like Fira Code is often the go-to solution for improving readability, it doesn&amp;rsquo;t address the need for focus on a specific block of code. That&amp;rsquo;s where Focus shines - it dims the text outside the function currently highlighted by the cursor, effectively drawing the user&amp;rsquo;s attention to that particular code block.&#xA;Try it out and keep calm while watching your code.&lt;/p&gt;</description>
+				<description>&lt;p&gt;&lt;a href=&#34;https://github.com/larstvei/Focus&#34;&gt;Focus&lt;/a&gt; is a remarkable addition that enhances the Emacs experience, bringing joy to programmers.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Boot-ize your project</title>

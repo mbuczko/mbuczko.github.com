@@ -6,8 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="author" content="[Michał Buczko]">
 <meta name="description" content="The Clojure community is fortunate to have HugSQL - a brilliant library that simplifies working with SQL. HugSQL separates queries from the code, preventing them from cluttering .clj files and transforming them into plain Clojure functions within a namespace. These functions are quite intelligent; the underlying magic connects to PostgreSQL, SQLite, or any supported database via JDBC, executing defined queries with the provided function arguments.
-Simple, yet remarkably effective&hellip;
-Can we achieve something similar in Rust?
+Simple, yet remarkably effective. Can we achieve something similar in Rust?
 " />
 <meta name="keywords" content=", clojure, rust, sql" />
 <meta name="robots" content="noodp" />
@@ -30,7 +29,7 @@ Can we achieve something similar in Rust?
 
 
 
-<link rel="stylesheet" href="/main.acd73ce9959a99fc9b42d38e659d5462690a4f87401f950d87b7cb6de4d72bf0.css">
+<link rel="stylesheet" href="/main.36b9e3ef781d3de68f1dea7acde38a81459a8108f4fe684ed986167473e57ea7.css">
 
 
 
@@ -47,18 +46,16 @@ Can we achieve something similar in Rust?
 
 	<meta itemprop="name" content="HugSQLx - SQL queries turned into Rust functions">
 	<meta itemprop="description" content="The Clojure community is fortunate to have HugSQL - a brilliant library that simplifies working with SQL. HugSQL separates queries from the code, preventing them from cluttering .clj files and transforming them into plain Clojure functions within a namespace. These functions are quite intelligent; the underlying magic connects to PostgreSQL, SQLite, or any supported database via JDBC, executing defined queries with the provided function arguments.
-Simple, yet remarkably effective…
-Can we achieve something similar in Rust?">
+Simple, yet remarkably effective. Can we achieve something similar in Rust?">
 	<meta itemprop="datePublished" content="2022-10-30T21:45:00+01:00">
-	<meta itemprop="dateModified" content="2026-11-03T19:28:28+01:00">
+	<meta itemprop="dateModified" content="2026-12-16T23:17:45+01:00">
 	<meta itemprop="wordCount" content="298">
 	<meta itemprop="keywords" content="Clojure,Rust,Sql">
 
 	<meta name="twitter:card" content="summary">
 	<meta name="twitter:title" content="HugSQLx - SQL queries turned into Rust functions">
 	<meta name="twitter:description" content="The Clojure community is fortunate to have HugSQL - a brilliant library that simplifies working with SQL. HugSQL separates queries from the code, preventing them from cluttering .clj files and transforming them into plain Clojure functions within a namespace. These functions are quite intelligent; the underlying magic connects to PostgreSQL, SQLite, or any supported database via JDBC, executing defined queries with the provided function arguments.
-Simple, yet remarkably effective…
-Can we achieve something similar in Rust?">
+Simple, yet remarkably effective. Can we achieve something similar in Rust?">
 
 
 
@@ -145,8 +142,7 @@ Can we achieve something similar in Rust?">
 
       <div class="post-content">
         <p>The Clojure community is fortunate to have <a href="https://www.hugsql.org/">HugSQL</a> - a brilliant library that simplifies working with SQL. HugSQL separates queries from the code, preventing them from cluttering .clj files and transforming them into plain Clojure functions within a namespace. These functions are quite intelligent; the underlying magic connects to PostgreSQL, SQLite, or any supported database via JDBC, executing defined queries with the provided function arguments.</p>
-<p>Simple, yet remarkably effective&hellip;</p>
-<p>Can we achieve something similar in Rust?</p>
+<p>Simple, yet remarkably effective. Can we achieve something similar in Rust?</p>
 <p>It appears we can.</p>
 <img src="/images/hugsqlx.png">
 <h2 id="motivation">Motivation</h2>
@@ -160,7 +156,6 @@ Can we achieve something similar in Rust?">
 <h2 id="solution--poc">Solution (PoC)</h2>
 <p><a href="https://github.com/mbuczko/hugsqlx">HugSqlx</a> is still kind of proof-of-concept, doing its best to materialize these ideas. Although crate is at its newborn stage, it should be quite functional. Standing on the shoulders of awesome <a href="https://github.com/launchbadge/sqlx">SQLx</a> it implements query-as-a-function concept for 3 major databases: postgres, sqlite and mysql. From a technical point of view, entire logic comes down to a simple (more or less..) code transformation which generates a static trait functions for your struct.</p>
 <p>First results seem to be promising. I de-cluttered my sources, enjoy LSP happily providing me queries names via auto-completion. And, most importantly, I learned a lot about <a href="https://doc.rust-lang.org/reference/procedural-macros.html">procedural macros</a>.</p>
-
       </div>
     </article>
 

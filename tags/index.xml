@@ -10,13 +10,13 @@
 		
 		
 		
-			<lastBuildDate>Tue, 03 Nov 2026 19:28:28 +0100</lastBuildDate>
+			<lastBuildDate>Wed, 16 Dec 2026 23:26:53 +0100</lastBuildDate>
 		
 			<atom:link href="https://blog.bitside.pl/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Career</title>
 				<link>https://blog.bitside.pl/tags/career/</link>
-				<pubDate>Wed, 15 Jul 2026 00:32:00 +0200</pubDate>
+				<pubDate>Wed, 16 Dec 2026 22:18:00 +0100</pubDate>
 				<guid>https://blog.bitside.pl/tags/career/</guid>
 				<description></description>
 			</item>
@@ -74,13 +74,6 @@
 				<link>https://blog.bitside.pl/tags/gnus/</link>
 				<pubDate>Fri, 30 Mar 2012 21:30:00 +0200</pubDate>
 				<guid>https://blog.bitside.pl/tags/gnus/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Orgmode</title>
-				<link>https://blog.bitside.pl/tags/orgmode/</link>
-				<pubDate>Wed, 04 Jan 2012 17:38:00 +0100</pubDate>
-				<guid>https://blog.bitside.pl/tags/orgmode/</guid>
 				<description></description>
 			</item>
 	</channel>

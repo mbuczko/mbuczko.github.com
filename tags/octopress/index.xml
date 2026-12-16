@@ -10,7 +10,7 @@
 		
 		
 		
-			<lastBuildDate>Tue, 03 Nov 2026 19:28:28 +0100</lastBuildDate>
+			<lastBuildDate>Wed, 16 Dec 2026 23:17:45 +0100</lastBuildDate>
 		
 			<atom:link href="https://blog.bitside.pl/tags/octopress/index.xml" rel="self" type="application/rss+xml" />
 			<item>
@@ -18,7 +18,7 @@
 				<link>https://blog.bitside.pl/posts/moving-to-octopress/</link>
 				<pubDate>Wed, 04 Jul 2012 22:10:00 +0200</pubDate>
 				<guid>https://blog.bitside.pl/posts/moving-to-octopress/</guid>
-				<description>&lt;p&gt;Finally, after few attempts I decided to move all my posts from tumblr blog to octopress. There were few reasons behind this decision:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;I like having entire blog under my own control. Octopress keeps whole the stuff under git which gives history of all changes, branches and tags. That&amp;rsquo;s really awesome for programmer like me.&lt;/li&gt;&#xA;&lt;li&gt;Hosting on github. There are not enough words to express how github revolutionized my daily workflow. I use this brilliant application in my everyday work, so why shouldn&amp;rsquo;t I use it for blogging too.&lt;/li&gt;&#xA;&lt;li&gt;Ruby. I love ruby. Octopress is based on ruby, thus I love octopress too :)&lt;/li&gt;&#xA;&lt;li&gt;Emacs. I&amp;rsquo;m org-mode addicted. Having a possibility to blog using org-mode is priceless.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;If you consider simmilar transition and you need more reasons, look at &lt;a href=&#34;http://octopress.org/&#34;&gt;Octopress main page&lt;/a&gt;. It says why and how you may start your journey with Octopress.&lt;/p&gt;</description>
+				<description>&lt;p&gt;Finally, after few attempts I decided to move all my posts from tumblr blog to octopress.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

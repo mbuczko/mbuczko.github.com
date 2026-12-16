@@ -5,8 +5,33 @@
         <description>Recent content in Posts on Bit side of life</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>en-us</language>
-        <lastBuildDate>Wed, 15 Jul 2026 00:32:00 +0200</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 22:18:00 +0100</lastBuildDate>
         <atom:link href="https://blog.bitside.pl/posts/index.xml" rel="self" type="application/rss+xml" />
+        
+        <item>
+            <title>What wealth actually is</title>
+            <link>https://blog.bitside.pl/posts/real-wealth/</link>
+            <pubDate>Wed, 16 Dec 2026 22:18:00 +0100</pubDate>
+            
+            <guid>https://blog.bitside.pl/posts/real-wealth/</guid>
+            <description>&lt;p&gt;I&amp;rsquo;m not sure who to credit for these thoughts - I found them some time ago buried deep in my notes.
+And I feel like they are now even more actual than ever&amp;hellip;&lt;/p&gt;</description>
+            <content type="html"><![CDATA[<p>I&rsquo;m not sure who to credit for these thoughts - I found them some time ago buried deep in my notes.
+And I feel like they are now even more actual than ever&hellip;</p>
+<p>What wealth actually is:</p>
+<p>It&rsquo;s your time.</p>
+<p>It&rsquo;s your health.</p>
+<p>It&rsquo;s a quiet mind.</p>
+<p>It&rsquo;s work that matters.</p>
+<p>It&rsquo;s rest without apology.</p>
+<p>It&rsquo;s sleep that comes easy.</p>
+<p>It&rsquo;s a name you stand behind.</p>
+<p>It&rsquo;s <strong>enough</strong>, and knowing it is enough.</p>
+<p>It&rsquo;s your friend who tells you the truth.</p>
+<p>It&rsquo;s a table with the right people at it.</p>
+<p>It&rsquo;s freedom no one can hand you or take.</p>
+<p>It&rsquo;s the difference you made that outlives you.</p>]]></content>
+        </item>
         
         <item>
             <title>Love letter to future me</title>
@@ -14,9 +39,10 @@
             <pubDate>Wed, 15 Jul 2026 00:32:00 +0200</pubDate>
             
             <guid>https://blog.bitside.pl/posts/interview/</guid>
-            <description>&lt;p&gt;For a while now, I&amp;rsquo;ve had the unique chance to interview candidates for senior engineering roles at a company I work for. After speaking with dozens of people, I started noticing the same patterns coming up again and again - the ones that make interviews go sideways. And knowing that I&amp;rsquo;ll be on the other side of the table one day, I decided to write these down for future me. Some of them are obvious. Which is exactly why people keep forgetting them. And odds are, I will too.&lt;/p&gt;</description>
-            <content type="html"><![CDATA[<p>For a while now, I&rsquo;ve had the unique chance to interview candidates for senior engineering roles at a company I work for. After speaking with dozens of people, I started noticing the same patterns coming up again and again - the ones that make interviews go sideways. And knowing that I&rsquo;ll be on the other side of the table one day, I decided to write these down for future me. Some of them are obvious. Which is exactly why people keep forgetting them. And odds are, I will too.</p>
-<p>And so there a few:</p>
+            <description>&lt;p&gt;For a while now, I&amp;rsquo;ve had the unique chance to interview candidates for senior engineering roles at a company I work for. After speaking with dozens of people, I started noticing the same patterns coming up again and again - the ones that make interviews go sideways. And knowing that I&amp;rsquo;ll be on the other side of the table one day, I decided to write these down for future me. Some of them are obvious. Which is exactly why people keep forgetting them.&lt;/p&gt;
+&lt;p&gt;And odds are, I will too.&lt;/p&gt;</description>
+            <content type="html"><![CDATA[<p>For a while now, I&rsquo;ve had the unique chance to interview candidates for senior engineering roles at a company I work for. After speaking with dozens of people, I started noticing the same patterns coming up again and again - the ones that make interviews go sideways. And knowing that I&rsquo;ll be on the other side of the table one day, I decided to write these down for future me. Some of them are obvious. Which is exactly why people keep forgetting them.</p>
+<p>And odds are, I will too.</p>
 <h2 id="don-t-be-late">don&rsquo;t be late</h2>
 <p>Sounds obvious, but I&rsquo;m still shocked how often people break this rule. Life happens, and most interviewers will understand - they&rsquo;re human after all (at least most of them). But whatever kept you, please reach out to the interviewer or whoever scheduled the meeting and let them know. It&rsquo;s basic professional courtesy. The worst thing you can do is join 10 minutes late without a word, acting as if nothing happened.</p>
 <h2 id="know-your-weapon">know your weapon</h2>
@@ -44,11 +70,9 @@
             
             <guid>https://blog.bitside.pl/posts/hugsqlx/</guid>
             <description>&lt;p&gt;The Clojure community is fortunate to have &lt;a href=&#34;https://www.hugsql.org/&#34;&gt;HugSQL&lt;/a&gt; - a brilliant library that simplifies working with SQL. HugSQL separates queries from the code, preventing them from cluttering .clj files and transforming them into plain Clojure functions within a namespace. These functions are quite intelligent; the underlying magic connects to PostgreSQL, SQLite, or any supported database via JDBC, executing defined queries with the provided function arguments.&lt;/p&gt;
-&lt;p&gt;Simple, yet remarkably effective&amp;hellip;&lt;/p&gt;
-&lt;p&gt;Can we achieve something similar in Rust?&lt;/p&gt;</description>
+&lt;p&gt;Simple, yet remarkably effective. Can we achieve something similar in Rust?&lt;/p&gt;</description>
             <content type="html"><![CDATA[<p>The Clojure community is fortunate to have <a href="https://www.hugsql.org/">HugSQL</a> - a brilliant library that simplifies working with SQL. HugSQL separates queries from the code, preventing them from cluttering .clj files and transforming them into plain Clojure functions within a namespace. These functions are quite intelligent; the underlying magic connects to PostgreSQL, SQLite, or any supported database via JDBC, executing defined queries with the provided function arguments.</p>
-<p>Simple, yet remarkably effective&hellip;</p>
-<p>Can we achieve something similar in Rust?</p>
+<p>Simple, yet remarkably effective. Can we achieve something similar in Rust?</p>
 <p>It appears we can.</p>
 <img src="/images/hugsqlx.png">
 <h2 id="motivation">Motivation</h2>
@@ -61,8 +85,7 @@
 <p>Lastly, turning queries into functions enables out-of-the-box auto-completion and quick documentation views, provided your Language Server Protocol (LSP) is up to the task.</p>
 <h2 id="solution--poc">Solution (PoC)</h2>
 <p><a href="https://github.com/mbuczko/hugsqlx">HugSqlx</a> is still kind of proof-of-concept, doing its best to materialize these ideas. Although crate is at its newborn stage, it should be quite functional. Standing on the shoulders of awesome <a href="https://github.com/launchbadge/sqlx">SQLx</a> it implements query-as-a-function concept for 3 major databases: postgres, sqlite and mysql. From a technical point of view, entire logic comes down to a simple (more or less..) code transformation which generates a static trait functions for your struct.</p>
-<p>First results seem to be promising. I de-cluttered my sources, enjoy LSP happily providing me queries names via auto-completion. And, most importantly, I learned a lot about <a href="https://doc.rust-lang.org/reference/procedural-macros.html">procedural macros</a>.</p>
-]]></content>
+<p>First results seem to be promising. I de-cluttered my sources, enjoy LSP happily providing me queries names via auto-completion. And, most importantly, I learned a lot about <a href="https://doc.rust-lang.org/reference/procedural-macros.html">procedural macros</a>.</p>]]></content>
         </item>
         
         <item>
@@ -78,46 +101,12 @@ Try it out and keep calm while watching your code.</p>]]></content>
         </item>
         
         <item>
-            <title>Boot-ize your project</title>
-            <link>https://blog.bitside.pl/posts/bootize-your-project/</link>
-            <pubDate>Sun, 09 Oct 2016 13:40:00 +0200</pubDate>
-            
-            <guid>https://blog.bitside.pl/posts/bootize-your-project/</guid>
-            <description>&lt;p&gt;Maven or gradle? Grunt or gulp? Leiningen or boot…?&lt;/p&gt;
-&lt;p&gt;It doesn&amp;rsquo;t matter whether you&amp;rsquo;re a front- or back-end dev, sooner or later you have to complete your toolbox and choose a right hammer for the right nail. The problem is, all these tools in our ever changing programming world rotate so fast and details between them become so subtle that you&amp;rsquo;re barely able to check all of them out, understand the philosophy behind and take a reasonable decision. In particular it&amp;rsquo;s noticeable in javascript world where new ideas emerge with the speed of light. Do you know what&amp;rsquo;s the usual lifetime of shiny new javascript library, one of 4 hundreds coming out daily? Well, I don&amp;rsquo;t know too but I guess you wouldn&amp;rsquo;t be able to complete a todo app before the library of your choice became deprecated :)&lt;/p&gt;</description>
-            <content type="html"><![CDATA[<p>Maven or gradle? Grunt or gulp? Leiningen or boot…?</p>
-<p>It doesn&rsquo;t matter whether you&rsquo;re a front- or back-end dev, sooner or later you have to complete your toolbox and choose a right hammer for the right nail. The problem is, all these tools in our ever changing programming world rotate so fast and details between them become so subtle that you&rsquo;re barely able to check all of them out, understand the philosophy behind and take a reasonable decision. In particular it&rsquo;s noticeable in javascript world where new ideas emerge with the speed of light. Do you know what&rsquo;s the usual lifetime of shiny new javascript library, one of 4 hundreds coming out daily? Well, I don&rsquo;t know too but I guess you wouldn&rsquo;t be able to complete a todo app before the library of your choice became deprecated :)</p>
-<p>Speaking of project building tools, as a Clojurists we happily sit in a comfort zone. Up until recently, there was only one way to keep your clojure project organized - <a href="http://http//leiningen.org/">Leiningen</a>. Elegant declarative way which leiningen used to describe entire project with all its dependencies and profiles immediately reminded me of maven tons of hand-crafted pom.xmls. Easy when you finally get it, extremally hard when you try to customize.</p>
-<p>Right on the other corner stands Boot. Instead of declarative DSL it gives a full power of Clojure - each task is just a Clojure function. It&rsquo;s even more fun when you realize that boot tasks can be called (just as regular functions) straight from REPL. Having seen that first time crazy idea sparkled in my mind…</p>
-<p>I guess every Clojurist already read <a href="http://thinkrelevance.com/blog/2013/06/04/clojure-workflow-reloaded">Clojure Workflow Reloaded</a>. General idea behind is dead simple. To have a reloadable “system” one needs to implement start/stop/reset functions and call them to start the system, to stop it and reload when needed. Now, let&rsquo;s assume we have it already written, it works as expected and the only pain is to switch to repl and call our reset function each time something substantial has changed in our app.</p>
-<p>Wouldn&rsquo;t it be nicer to have resetting under the Emacs shortcut so every Clojure project following Stuart&rsquo;s reloadable flow (ie. having system start/stop/reset implemented) could be restarted just by a simple key stroke?</p>
-<p>This is where Boot really shines. To have system reloadable by Boot we need to implement reset task:</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-clojure" data-lang="clojure"><span class="line"><span class="cl"><span class="p">(</span><span class="nf">require</span> <span class="o">&#39;</span><span class="p">[</span><span class="nv">foo.system</span><span class="p">])</span>
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl"><span class="p">(</span><span class="nf">deftask</span> <span class="nv">reset</span>
-</span></span><span class="line"><span class="cl">  <span class="s">&#34;Restarts system&#34;</span>
-</span></span><span class="line"><span class="cl">  <span class="p">[]</span>
-</span></span><span class="line"><span class="cl">  <span class="p">(</span><span class="nf">foo.system/reset</span><span class="p">))</span>
-</span></span></code></pre></div><p>Each boot-ized project following this simple rule immediately becomes reset-able just by calling boot.user/reset. That simply means, we could evaluate it directly from Emacs connected to REPL via glorious Cider:</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-clojure" data-lang="clojure"><span class="line"><span class="cl"><span class="p">(</span><span class="nf">defun</span> <span class="nv">repl-reset</span> <span class="p">()</span>
-</span></span><span class="line"><span class="cl">  <span class="s">&#34;Sends (reset) to currently running repl&#34;</span>
-</span></span><span class="line"><span class="cl">  <span class="p">(</span><span class="nf">interactive</span><span class="p">)</span>
-</span></span><span class="line"><span class="cl">  <span class="p">(</span><span class="nf">save-buffer</span><span class="p">)</span>
-</span></span><span class="line"><span class="cl">  <span class="p">(</span><span class="nf">cider-interactive-eval</span> <span class="s">&#34;(boot.user/reset)&#34;</span><span class="p">))</span>
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl"><span class="p">(</span><span class="nf">global-set-key</span> <span class="p">(</span><span class="nf">kbd</span> <span class="s">&#34;C-x x&#34;</span><span class="p">)</span> <span class="ss">&#39;repl-reset</span><span class="p">)</span>
-</span></span></code></pre></div><p>Have a nice system resets ;)</p>
-]]></content>
-        </item>
-        
-        <item>
             <title>Emacs Windows Switching</title>
             <link>https://blog.bitside.pl/posts/emacs-windows-switching/</link>
             <pubDate>Sun, 09 Oct 2016 16:52:00 +0200</pubDate>
             
             <guid>https://blog.bitside.pl/posts/emacs-windows-switching/</guid>
-            <description>&lt;p&gt;It takes a few days for beginner Emacs user to learn what&amp;rsquo;s the difference between windows and frames. Then usually next question arises: how to switch between multiple windows within same Emacs frame?&lt;/p&gt;
-&lt;p&gt;The most obvious way is to use mouse/touchpad of course. It&amp;rsquo;s easy at the beginning but horribly distracting in a long term. Emacs unfortunately doesn&amp;rsquo;t really help with its crazy default shortcuts. There is C-x o described as “select another window” which cycles through all available windows. Well, good luck with selecting windows this way longer than a day.&lt;/p&gt;</description>
+            <description>&lt;p&gt;It takes a few days for beginner Emacs user to learn what&amp;rsquo;s the difference between windows and frames. Then usually next question arises: how to switch between multiple windows within same Emacs frame?&lt;/p&gt;</description>
             <content type="html"><![CDATA[<p>It takes a few days for beginner Emacs user to learn what&rsquo;s the difference between windows and frames. Then usually next question arises: how to switch between multiple windows within same Emacs frame?</p>
 <p>The most obvious way is to use mouse/touchpad of course. It&rsquo;s easy at the beginning but horribly distracting in a long term. Emacs unfortunately doesn&rsquo;t really help with its crazy default shortcuts. There is C-x o described as “select another window” which cycles through all available windows. Well, good luck with selecting windows this way longer than a day.</p>
 <p>But hey, there is a hope. Default windows switching is so insane that lot of people tried to address this problem with additional packages. One of the most popular is <a href="https://melpa.org/#/window-numbering">window numbering</a>:</p>
@@ -128,8 +117,7 @@ Try it out and keep calm while watching your code.</p>]]></content>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-lisp" data-lang="lisp"><span class="line"><span class="cl"><span class="p">(</span><span class="nv">defadvice</span> <span class="nv">select-window-by-number</span> <span class="p">(</span><span class="nv">after</span> <span class="nv">select-window</span> <span class="nv">activate</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl">  <span class="p">(</span><span class="nv">golden-ratio</span><span class="p">))</span>
 </span></span></code></pre></div><p>This is how it looks like in action:</p>
-<img src="/images/emacs-window-switching.gif" width="760">
-]]></content>
+<img src="/images/emacs-window-switching.gif" width="760">]]></content>
         </item>
         
         <item>
@@ -138,8 +126,7 @@ Try it out and keep calm while watching your code.</p>]]></content>
             <pubDate>Sun, 02 Aug 2015 11:29:00 +0200</pubDate>
             
             <guid>https://blog.bitside.pl/posts/clojure-for-fun-and-profit/</guid>
-            <description>&lt;p&gt;This is my initial blog note - first from series I&amp;rsquo;m going to write about one of the most innovative programming languages we can hear of nowadays - about Clojure. New incarnation of almost forgotten Lisp came back onto scene bending minds of thousands of programmers who suddenly discover again the joy of programming.&lt;/p&gt;
-&lt;p&gt;Lot of arcticles have been already written about Clojure and why it&amp;rsquo;s so attractive. Not to repeat all of these oh&amp;rsquo;s and ah&amp;rsquo;s I would like to sum up things most important for me as a long-time professional java programmer:&lt;/p&gt;</description>
+            <description>&lt;p&gt;This is my initial blog note - first from series I&amp;rsquo;m going to write about one of the most innovative programming languages we can hear of nowadays - about Clojure. New incarnation of almost forgotten Lisp came back onto scene bending minds of thousands of programmers who suddenly discover again the joy of programming.&lt;/p&gt;</description>
             <content type="html"><![CDATA[<p>This is my initial blog note - first from series I&rsquo;m going to write about one of the most innovative programming languages we can hear of nowadays - about Clojure. New incarnation of almost forgotten Lisp came back onto scene bending minds of thousands of programmers who suddenly discover again the joy of programming.</p>
 <p>Lot of arcticles have been already written about Clojure and why it&rsquo;s so attractive. Not to repeat all of these oh&rsquo;s and ah&rsquo;s I would like to sum up things most important for me as a long-time professional java programmer:</p>
 <ul>
@@ -173,26 +160,7 @@ Try it out and keep calm while watching your code.</p>]]></content>
 <li>No frameworks. That&rsquo;s the least impressive but very important point. Coming into Clojure world you immediately discover there are no fully blown web frameworks, dependency injection frameworks, whatsoever frameworks. Seems sad at the beginning but while your experience grow you realise it&rsquo;s much easier to grab few popular libraries and tie them together by yourself rather than spend next few months on debugging framework code and wonder how to implement a thing that wasn&rsquo;t planned by framework creators before.</li>
 </ul>
 <p>Still interested in Clojure? Good to hear. In a next few posts I&rsquo;ll try to describe in detail few libraries/tools that impressed me the most while I was experimenting with Clojure functional programming. To have a track of all articles and repositories that occured to be really useful I&rsquo;ve created a github repo containing all the links: <a href="https://github.com/mbuczko/awesome-clojure">awesome-clojure</a>.</p>
-<p>Enjoy!</p>
-]]></content>
-        </item>
-        
-        <item>
-            <title>Swank JS</title>
-            <link>https://blog.bitside.pl/posts/swank-js/</link>
-            <pubDate>Mon, 16 Jul 2012 21:20:00 +0200</pubDate>
-            
-            <guid>https://blog.bitside.pl/posts/swank-js/</guid>
-            <description>&lt;p&gt;Have you ever wanted to modify your browser&amp;rsquo;s content directly from a text editor?&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;http://emacsrocks.com/e11.html&#34;&gt;Episode 11&lt;/a&gt; of Emacs Rocks shows how swank-js can seriously speed up your web development workflow. If you haven&amp;rsquo;t added Emacs Rocks to your RSS reader yet, I highly recommend it - it&amp;rsquo;s a great source of tips and tricks for daily Emacs use.&lt;/p&gt;
-&lt;p&gt;So what is swank-js? As its GitHub description says, it provides a JavaScript REPL (read-eval-print loop) connected to your browser via Socket.IO. In practice, this means any JavaScript expression you type in the REPL immediately affects the page you&amp;rsquo;re connected to. Better yet, you don&amp;rsquo;t even need the shell - you can send code and CSS to the browser directly from your working buffer.&lt;/p&gt;</description>
-            <content type="html"><![CDATA[<p>Have you ever wanted to modify your browser&rsquo;s content directly from a text editor?</p>
-<p><a href="http://emacsrocks.com/e11.html">Episode 11</a> of Emacs Rocks shows how swank-js can seriously speed up your web development workflow. If you haven&rsquo;t added Emacs Rocks to your RSS reader yet, I highly recommend it - it&rsquo;s a great source of tips and tricks for daily Emacs use.</p>
-<p>So what is swank-js? As its GitHub description says, it provides a JavaScript REPL (read-eval-print loop) connected to your browser via Socket.IO. In practice, this means any JavaScript expression you type in the REPL immediately affects the page you&rsquo;re connected to. Better yet, you don&rsquo;t even need the shell - you can send code and CSS to the browser directly from your working buffer.</p>
-<p>Sounds familiar? If not, check out Bret Victor&rsquo;s <a href="http://vimeo.com/36579366">Inventing on Principle</a> - one of those tech talks that sticks with you long after you&rsquo;ve watched it.</p>
-<p>swank-js filled a gap in my web development toolbox that I had previously tried to fill with <a href="https://github.com/bard/mozrepl/wiki/">moz-repl</a>. Unfortunately, moz-repl only works with Mozilla-based browsers - no Chrome, no Safari.</p>
-<p>Now I&rsquo;m extremely happy with Chrome on one screen, Emacs on the other, and instant visual feedback just one <code>C-c C-c</code> away.</p>
-]]></content>
+<p>Enjoy!</p>]]></content>
         </item>
         
         <item>
@@ -204,6 +172,37 @@ Try it out and keep calm while watching your code.</p>]]></content>
             <description>&lt;p&gt;I&amp;rsquo;d like to share with a little gem: &lt;a href=&#34;http://play.typeracer.com/&#34;&gt;TypeRacer&lt;/a&gt; - a place where you can measure your typing speed and compete against other participants. Fair warning: it&amp;rsquo;s dangerously addicting.&lt;/p&gt;</description>
             <content type="html"><![CDATA[<p>I&rsquo;d like to share with a little gem: <a href="http://play.typeracer.com/">TypeRacer</a> - a place where you can measure your typing speed and compete against other participants. Fair warning: it&rsquo;s dangerously addicting.</p>
 <p>If you thought you were a decent typist, this site will quickly humble you. Your self-esteem may take a hit - mine certainly did, clocking in at a shameful 54 words per minute. I was convinced I could easily beat <a href="http://www.youtube.com/watch?v=4GDusA21cEA">this guy</a>, but 227 words per minute turned out to be just a little out of my reach. I&rsquo;d need a few more fingers - ten or so ought to do it :)</p>]]></content>
+        </item>
+        
+        <item>
+            <title>Boot-ize your project</title>
+            <link>https://blog.bitside.pl/posts/bootize-your-project/</link>
+            <pubDate>Sun, 09 Oct 2016 13:40:00 +0200</pubDate>
+            
+            <guid>https://blog.bitside.pl/posts/bootize-your-project/</guid>
+            <description>&lt;p&gt;Maven or gradle? Grunt or gulp? Leiningen or boot…?&lt;/p&gt;</description>
+            <content type="html"><![CDATA[<p>Maven or gradle? Grunt or gulp? Leiningen or boot…?</p>
+<p>It doesn&rsquo;t matter whether you&rsquo;re a front- or back-end dev, sooner or later you have to complete your toolbox and choose a right hammer for the right nail. The problem is, all these tools in our ever changing programming world rotate so fast and details between them become so subtle that you&rsquo;re barely able to check all of them out, understand the philosophy behind and take a reasonable decision. In particular it&rsquo;s noticeable in javascript world where new ideas emerge with the speed of light. Do you know what&rsquo;s the usual lifetime of shiny new javascript library, one of 4 hundreds coming out daily? Well, I don&rsquo;t know too but I guess you wouldn&rsquo;t be able to complete a todo app before the library of your choice became deprecated :)</p>
+<p>Speaking of project building tools, as a Clojurists we happily sit in a comfort zone. Up until recently, there was only one way to keep your clojure project organized - <a href="http://http//leiningen.org/">Leiningen</a>. Elegant declarative way which leiningen used to describe entire project with all its dependencies and profiles immediately reminded me of maven tons of hand-crafted pom.xmls. Easy when you finally get it, extremally hard when you try to customize.</p>
+<p>Right on the other corner stands Boot. Instead of declarative DSL it gives a full power of Clojure - each task is just a Clojure function. It&rsquo;s even more fun when you realize that boot tasks can be called (just as regular functions) straight from REPL. Having seen that first time crazy idea sparkled in my mind…</p>
+<p>I guess every Clojurist already read <a href="http://thinkrelevance.com/blog/2013/06/04/clojure-workflow-reloaded">Clojure Workflow Reloaded</a>. General idea behind is dead simple. To have a reloadable “system” one needs to implement start/stop/reset functions and call them to start the system, to stop it and reload when needed. Now, let&rsquo;s assume we have it already written, it works as expected and the only pain is to switch to repl and call our reset function each time something substantial has changed in our app.</p>
+<p>Wouldn&rsquo;t it be nicer to have resetting under the Emacs shortcut so every Clojure project following Stuart&rsquo;s reloadable flow (ie. having system start/stop/reset implemented) could be restarted just by a simple key stroke?</p>
+<p>This is where Boot really shines. To have system reloadable by Boot we need to implement reset task:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-clojure" data-lang="clojure"><span class="line"><span class="cl"><span class="p">(</span><span class="nf">require</span> <span class="o">&#39;</span><span class="p">[</span><span class="nv">foo.system</span><span class="p">])</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="p">(</span><span class="nf">deftask</span> <span class="nv">reset</span>
+</span></span><span class="line"><span class="cl">  <span class="s">&#34;Restarts system&#34;</span>
+</span></span><span class="line"><span class="cl">  <span class="p">[]</span>
+</span></span><span class="line"><span class="cl">  <span class="p">(</span><span class="nf">foo.system/reset</span><span class="p">))</span>
+</span></span></code></pre></div><p>Each boot-ized project following this simple rule immediately becomes reset-able just by calling boot.user/reset. That simply means, we could evaluate it directly from Emacs connected to REPL via glorious Cider:</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-clojure" data-lang="clojure"><span class="line"><span class="cl"><span class="p">(</span><span class="nf">defun</span> <span class="nv">repl-reset</span> <span class="p">()</span>
+</span></span><span class="line"><span class="cl">  <span class="s">&#34;Sends (reset) to currently running repl&#34;</span>
+</span></span><span class="line"><span class="cl">  <span class="p">(</span><span class="nf">interactive</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">  <span class="p">(</span><span class="nf">save-buffer</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl">  <span class="p">(</span><span class="nf">cider-interactive-eval</span> <span class="s">&#34;(boot.user/reset)&#34;</span><span class="p">))</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="p">(</span><span class="nf">global-set-key</span> <span class="p">(</span><span class="nf">kbd</span> <span class="s">&#34;C-x x&#34;</span><span class="p">)</span> <span class="ss">&#39;repl-reset</span><span class="p">)</span>
+</span></span></code></pre></div><p>Have a nice system resets ;)</p>]]></content>
         </item>
         
         <item>
@@ -241,77 +240,18 @@ Try it out and keep calm while watching your code.</p>]]></content>
         </item>
         
         <item>
-            <title>Be social</title>
-            <link>https://blog.bitside.pl/posts/be-social/</link>
-            <pubDate>Wed, 04 Jul 2012 21:10:00 +0200</pubDate>
+            <title>Swank JS</title>
+            <link>https://blog.bitside.pl/posts/swank-js/</link>
+            <pubDate>Mon, 16 Jul 2012 21:20:00 +0200</pubDate>
             
-            <guid>https://blog.bitside.pl/posts/be-social/</guid>
-            <description>&lt;p&gt;Emacs isn’t only a best-class editor which offers you productivity boost for free. It’s also all-in-one environment which embeds most frequently used tools like console (eshell), irc (erc), news reader (gnus) and… well known “social” gadgets like gtalk and twitter. Yes, that means, you may communicate with friends and check your tweets not even leaving editor window.&lt;/p&gt;
-&lt;p&gt;Let me show how to configure both.&lt;/p&gt;
-&lt;h2 id=&#34;gtalk&#34;&gt;GTalk&lt;/h2&gt;
-&lt;p&gt;Gtalk bases on open protocol (jabber), so the only thing we need is a jabber client. Looking at emacs wiki you will easily find &lt;a href=&#34;http://www.emacswiki.org/emacs/JabberEl&#34;&gt;this one&lt;/a&gt; along with exhaustive documentation.&lt;/p&gt;</description>
-            <content type="html"><![CDATA[<p>Emacs isn’t only a best-class editor which offers you productivity boost for free. It’s also all-in-one environment which embeds most frequently used tools like console (eshell), irc (erc), news reader (gnus) and… well known “social” gadgets like gtalk and twitter. Yes, that means, you may communicate with friends and check your tweets not even leaving editor window.</p>
-<p>Let me show how to configure both.</p>
-<h2 id="gtalk">GTalk</h2>
-<p>Gtalk bases on open protocol (jabber), so the only thing we need is a jabber client. Looking at emacs wiki you will easily find <a href="http://www.emacswiki.org/emacs/JabberEl">this one</a> along with exhaustive documentation.</p>
-<p>There is also additional <a href="http://www.emacswiki.org/emacs/GoogleTalk">wiki page</a> dedicated to jabber+gtalk configuration, so if you need details take a look at it.</p>
-<p>You may also base on my own configuration:</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-lisp" data-lang="lisp"><span class="line"><span class="cl"><span class="p">(</span><span class="k">setq</span> <span class="nv">jabber-account-list</span> <span class="o">&#39;</span><span class="p">((</span><span class="s">&#34;username@gmail.com&#34;</span>
-</span></span><span class="line"><span class="cl">                              <span class="p">(</span><span class="ss">:password</span> <span class="o">.</span> <span class="no">nil</span><span class="p">)</span>
-</span></span><span class="line"><span class="cl">                              <span class="p">(</span><span class="ss">:network-server</span> <span class="o">.</span> <span class="s">&#34;talk.google.com&#34;</span><span class="p">)</span>
-</span></span><span class="line"><span class="cl">                              <span class="p">(</span><span class="ss">:port</span> <span class="o">.</span> <span class="mi">443</span><span class="p">)</span>
-</span></span><span class="line"><span class="cl">                              <span class="p">(</span><span class="ss">:connection-type</span> <span class="o">.</span> <span class="nv">ssl</span><span class="p">)))</span>
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">      <span class="nv">jabber-vcard-avatars-retrieve</span> <span class="no">nil</span>
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">      <span class="nv">my-chat-prompt</span> <span class="s">&#34;[%t] %n &#34;</span>
-</span></span><span class="line"><span class="cl">      <span class="nv">jabber-muc-private-foreign-prompt-format</span> <span class="s">&#34;[%t] %g/%n &#34;</span>
-</span></span><span class="line"><span class="cl">      <span class="nv">jabber-chat-foreign-prompt-format</span> <span class="nv">my-chat-prompt</span>
-</span></span><span class="line"><span class="cl">      <span class="nv">jabber-chat-local-prompt-format</span> <span class="nv">my-chat-prompt</span>
-</span></span><span class="line"><span class="cl">      <span class="nv">jabber-groupchat-prompt-format</span> <span class="nv">my-chat-prompt</span>
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">      <span class="nv">jabber-chat-header-line-format</span>
-</span></span><span class="line"><span class="cl">      <span class="o">&#39;</span><span class="p">(</span><span class="s">&#34; &#34;</span> <span class="p">(</span><span class="ss">:eval</span> <span class="p">(</span><span class="nv">jabber-jid-displayname</span> <span class="nv">jabber-chatting-with</span><span class="p">))</span>
-</span></span><span class="line"><span class="cl">      <span class="s">&#34; &#34;</span> <span class="p">(</span><span class="ss">:eval</span> <span class="p">(</span><span class="nv">jabber-jid-resource</span> <span class="nv">jabber-chatting-with</span><span class="p">))</span> <span class="s">&#34;\t&#34;</span><span class="c1">;</span>
-</span></span><span class="line"><span class="cl">      <span class="p">(</span><span class="ss">:eval</span> <span class="p">(</span><span class="k">let</span> <span class="p">((</span><span class="nv">buddy</span> <span class="p">(</span><span class="nv">jabber-jid-symbol</span> <span class="nv">jabber-chatting-with</span><span class="p">)))</span>
-</span></span><span class="line"><span class="cl">                 <span class="p">(</span><span class="nv">propertize</span>
-</span></span><span class="line"><span class="cl">                  <span class="p">(</span><span class="nb">or</span>
-</span></span><span class="line"><span class="cl">                   <span class="p">(</span><span class="nf">cdr</span> <span class="p">(</span><span class="nf">assoc</span> <span class="p">(</span><span class="nf">get</span> <span class="nv">buddy</span> <span class="ss">&#39;show</span><span class="p">)</span> <span class="nv">jabber-presence-strings</span><span class="p">))</span>
-</span></span><span class="line"><span class="cl">                   <span class="p">(</span><span class="nf">get</span> <span class="nv">buddy</span> <span class="ss">&#39;show</span><span class="p">))</span>
-</span></span><span class="line"><span class="cl">                  <span class="ss">&#39;face</span>
-</span></span><span class="line"><span class="cl">                  <span class="p">(</span><span class="nb">or</span> <span class="p">(</span><span class="nf">cdr</span> <span class="p">(</span><span class="nf">assoc</span> <span class="p">(</span><span class="nf">get</span> <span class="nv">buddy</span> <span class="ss">&#39;show</span><span class="p">)</span> <span class="nv">jabber-presence-faces</span><span class="p">))</span>
-</span></span><span class="line"><span class="cl">                      <span class="ss">&#39;jabber-roster-user-online</span><span class="p">))))</span>
-</span></span><span class="line"><span class="cl">      <span class="s">&#34;\t&#34;</span> <span class="p">(</span><span class="ss">:eval</span> <span class="p">(</span><span class="nf">get</span> <span class="p">(</span><span class="nv">jabber-jid-symbol</span> <span class="nv">jabber-chatting-with</span><span class="p">)</span> <span class="ss">&#39;status</span><span class="p">))</span>
-</span></span><span class="line"><span class="cl">      <span class="p">(</span><span class="ss">:eval</span> <span class="p">(</span><span class="nb">unless</span> <span class="p">(</span><span class="nf">equal</span> <span class="s">&#34;&#34;</span> <span class="vg">*jabber-current-show*</span><span class="p">)</span>
-</span></span><span class="line"><span class="cl">                 <span class="p">(</span><span class="nv">concat</span> <span class="s">&#34;\t You&#39;re &#34;</span> <span class="vg">*jabber-current-show*</span>
-</span></span><span class="line"><span class="cl">                         <span class="s">&#34; (&#34;</span> <span class="vg">*jabber-current-status*</span> <span class="s">&#34;)&#34;</span><span class="p">)))))</span>
-</span></span></code></pre></div><p>It looks complicated at the first sight, but in fact there is nothing more than setting account details <code>jabber-account-list</code>, disabling retrieval of other people’s avatars <code>jabber-vcard-avatars-retrieve</code> and customizing prompts and header line <code>jabber-chat-header-line-format</code>.</p>
-<p>To launch jabber just with one command I use following function:</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-lisp" data-lang="lisp"><span class="line"><span class="cl"><span class="p">(</span><span class="nb">defun</span> <span class="nv">jabber</span><span class="p">()</span>
-</span></span><span class="line"><span class="cl">  <span class="p">(</span><span class="nv">interactive</span><span class="p">)</span>
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">  <span class="p">(</span><span class="nf">require</span> <span class="ss">&#39;jabber</span><span class="p">)</span>
-</span></span><span class="line"><span class="cl">  <span class="p">(</span><span class="k">setq</span> <span class="nv">jabber-chat-fill-long-lines</span> <span class="no">nil</span><span class="p">)</span>
-</span></span><span class="line"><span class="cl">  <span class="p">(</span><span class="nv">auto-fill-mode</span> <span class="mi">-1</span><span class="p">)</span>
-</span></span><span class="line"><span class="cl">  <span class="p">(</span><span class="nv">jabber-connect-all</span><span class="p">))</span>
-</span></span></code></pre></div><p>Now, <code>M-x jabber</code> connects immediately to gtalk kindly asking for password.</p>
-<h2 id="twitter">Twitter</h2>
-<p><a href="http://www.emacswiki.org/emacs/TwitteringMode">Twittering Mode</a> is all you need here. Similar to gtalk, I wrote a function which simplifies twitter launching:</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-lisp" data-lang="lisp"><span class="line"><span class="cl"><span class="p">(</span><span class="nb">defun</span> <span class="nv">twitter</span><span class="p">()</span>
-</span></span><span class="line"><span class="cl">  <span class="p">(</span><span class="nv">interactive</span><span class="p">)</span>
-</span></span><span class="line"><span class="cl">  <span class="p">(</span><span class="nf">require</span> <span class="ss">&#39;twittering-mode</span><span class="p">)</span>
-</span></span><span class="line"><span class="cl">  <span class="p">(</span><span class="nv">twit</span><span class="p">))</span>
-</span></span></code></pre></div><p>and simple configuration:</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-lisp" data-lang="lisp"><span class="line"><span class="cl"><span class="p">(</span><span class="k">setq</span> <span class="nv">twittering-use-master-password</span> <span class="no">t</span>
-</span></span><span class="line"><span class="cl">      <span class="nv">twittering-initial-timeline-spec-string</span>
-</span></span><span class="line"><span class="cl">      <span class="o">&#39;</span><span class="p">(</span><span class="s">&#34;:home&#34;</span>
-</span></span><span class="line"><span class="cl">        <span class="s">&#34;:replies&#34;</span>
-</span></span><span class="line"><span class="cl">        <span class="s">&#34;:direct_messages&#34;</span><span class="p">))</span>
-</span></span></code></pre></div><p><code>twittering-use-master-password</code> avoid having to authorize twittering-mode each time it’s launched. It keeps tokens in encrypted <code>=.twittering-mode.gpg</code> file. As you noticed, encryption is based on gpg so you also need <a href="http://www.emacswiki.org/emacs/GnuPG">GnuPG</a> and either <a href="http://www.emacswiki.org/emacs/EasyPG">EasyPG</a> or alpaca.el which I found <a href="https://github.com/unpluggd/alpaca.el">here</a>.</p>
-<p>Once it’s all installed, you are ready to start twittering mode <code>M-x twitter</code>. If it’s run first time, twittering mode will ask for authorizing PIN number which you can gather from twitter page. This page shows up immediately in your browser if you only allow emacs running web browser for you.</p>
-<p>Last thing is setting a password to <code>.twittering-mode.gpg</code> and exactly this password you have to provide each time you will run twittering-mode in the future.</p>
-<p>Good luck!</p>
-]]></content>
+            <guid>https://blog.bitside.pl/posts/swank-js/</guid>
+            <description>&lt;p&gt;Have you ever wanted to modify your browser&amp;rsquo;s content directly from a text editor?&lt;/p&gt;</description>
+            <content type="html"><![CDATA[<p>Have you ever wanted to modify your browser&rsquo;s content directly from a text editor?</p>
+<p><a href="http://emacsrocks.com/e11.html">Episode 11</a> of Emacs Rocks shows how swank-js can seriously speed up your web development workflow. If you haven&rsquo;t added Emacs Rocks to your RSS reader yet, I highly recommend it - it&rsquo;s a great source of tips and tricks for daily Emacs use.</p>
+<p>So what is swank-js? As its GitHub description says, it provides a JavaScript REPL (read-eval-print loop) connected to your browser via Socket.IO. In practice, this means any JavaScript expression you type in the REPL immediately affects the page you&rsquo;re connected to. Better yet, you don&rsquo;t even need the shell - you can send code and CSS to the browser directly from your working buffer.</p>
+<p>Sounds familiar? If not, check out Bret Victor&rsquo;s <a href="http://vimeo.com/36579366">Inventing on Principle</a> - one of those tech talks that sticks with you long after you&rsquo;ve watched it.</p>
+<p>swank-js filled a gap in my web development toolbox that I had previously tried to fill with <a href="https://github.com/bard/mozrepl/wiki/">moz-repl</a>. Unfortunately, moz-repl only works with Mozilla-based browsers - no Chrome, no Safari.</p>
+<p>Now I&rsquo;m extremely happy with Chrome on one screen, Emacs on the other, and instant visual feedback just one <code>C-c C-c</code> away.</p>]]></content>
         </item>
         
         <item>
@@ -320,23 +260,16 @@ Try it out and keep calm while watching your code.</p>]]></content>
             <pubDate>Wed, 04 Jul 2012 22:10:00 +0200</pubDate>
             
             <guid>https://blog.bitside.pl/posts/moving-to-octopress/</guid>
-            <description>&lt;p&gt;Finally, after few attempts I decided to move all my posts from tumblr blog to octopress. There were few reasons behind this decision:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;I like having entire blog under my own control. Octopress keeps whole the stuff under git which gives history of all changes, branches and tags. That&amp;rsquo;s really awesome for programmer like me.&lt;/li&gt;
-&lt;li&gt;Hosting on github. There are not enough words to express how github revolutionized my daily workflow. I use this brilliant application in my everyday work, so why shouldn&amp;rsquo;t I use it for blogging too.&lt;/li&gt;
-&lt;li&gt;Ruby. I love ruby. Octopress is based on ruby, thus I love octopress too :)&lt;/li&gt;
-&lt;li&gt;Emacs. I&amp;rsquo;m org-mode addicted. Having a possibility to blog using org-mode is priceless.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;If you consider simmilar transition and you need more reasons, look at &lt;a href=&#34;http://octopress.org/&#34;&gt;Octopress main page&lt;/a&gt;. It says why and how you may start your journey with Octopress.&lt;/p&gt;</description>
-            <content type="html"><![CDATA[<p>Finally, after few attempts I decided to move all my posts from tumblr blog to octopress. There were few reasons behind this decision:</p>
+            <description>&lt;p&gt;Finally, after few attempts I decided to move all my posts from tumblr blog to octopress.&lt;/p&gt;</description>
+            <content type="html"><![CDATA[<p>Finally, after few attempts I decided to move all my posts from tumblr blog to octopress.</p>
+<p>There were few reasons behind this decision:</p>
 <ul>
 <li>I like having entire blog under my own control. Octopress keeps whole the stuff under git which gives history of all changes, branches and tags. That&rsquo;s really awesome for programmer like me.</li>
 <li>Hosting on github. There are not enough words to express how github revolutionized my daily workflow. I use this brilliant application in my everyday work, so why shouldn&rsquo;t I use it for blogging too.</li>
 <li>Ruby. I love ruby. Octopress is based on ruby, thus I love octopress too :)</li>
 <li>Emacs. I&rsquo;m org-mode addicted. Having a possibility to blog using org-mode is priceless.</li>
 </ul>
-<p>If you consider simmilar transition and you need more reasons, look at <a href="http://octopress.org/">Octopress main page</a>. It says why and how you may start your journey with Octopress.</p>
-]]></content>
+<p>If you consider simmilar transition and you need more reasons, look at <a href="http://octopress.org/">Octopress main page</a>. It says why and how you may start your journey with Octopress.</p>]]></content>
         </item>
         
         <item>
@@ -470,47 +403,7 @@ Emacs*font: DejaVu Sans Mono-9
 </span></span><span class="line"><span class="cl">  <span class="nv">mm-text-html-renderer</span> <span class="ss">&#39;w3m</span>
 </span></span><span class="line"><span class="cl">  <span class="nv">w3m-display-inline-image</span> <span class="no">t</span><span class="p">)</span>
 </span></span></code></pre></div><p>Using <code>mm-text-html-renderer</code> we point at w3m as preferred web browser which is responsible for converting and formating HTML to something that Emacs is able to digest.</p>
-<p>This is end of the Gnus story, but as you probably noticed it&rsquo;s only the humble introduction of that beast. I hope it encouraged you to further researches.</p>
-]]></content>
-        </item>
-        
-        <item>
-            <title>Get notified</title>
-            <link>https://blog.bitside.pl/posts/get-notified/</link>
-            <pubDate>Wed, 04 Jan 2012 17:38:00 +0100</pubDate>
-            
-            <guid>https://blog.bitside.pl/posts/get-notified/</guid>
-            <description>&lt;p&gt;&lt;a href=&#34;http://orgmode.org/&#34;&gt;org-mode&lt;/a&gt; is undoubtedly one of the most versatile note-taking and planning tools I have ever encountered. It also ranks as my top choice for daily GTD practices.&lt;/p&gt;
-&lt;p&gt;Recently, I discovered a small feature that enhances my experience with org-mode even further - notifications. Imagine you’ve just scheduled an incredibly important meeting with your girlfriend, and being a natural programmer, you’ve already made an entry in your org-mode planner.&lt;/p&gt;
-&lt;p&gt;However, org-mode does not automatically alert you to upcoming events, making it easy to overlook them, especially when you are deep into your work, deciphering yet another Perl script&amp;hellip;&lt;/p&gt;</description>
-            <content type="html"><![CDATA[<p><a href="http://orgmode.org/">org-mode</a> is undoubtedly one of the most versatile note-taking and planning tools I have ever encountered. It also ranks as my top choice for daily GTD practices.</p>
-<p>Recently, I discovered a small feature that enhances my experience with org-mode even further - notifications. Imagine you’ve just scheduled an incredibly important meeting with your girlfriend, and being a natural programmer, you’ve already made an entry in your org-mode planner.</p>
-<p>However, org-mode does not automatically alert you to upcoming events, making it easy to overlook them, especially when you are deep into your work, deciphering yet another Perl script&hellip;</p>
-<p>But don’t worry! Notifications come to the rescue - just a few minutes before your meeting, you’ll receive a Growl or Growl-like message (possibly accompanied by an attention-grabbing ringtone) reminding you of your crucial appointment.</p>
-<p>To make this work on Windows, I utilized ToDoChiKu along with Snarl, which displays attractive Growl-like messages. First step is to register the Emacs application for notifications. Navigate to <code>C:\Program Files\full phat\Snarl\tools</code> where you’ll find heysnarl.exe. Then, enter the following command in the console:</p>
-<pre tabindex="0"><code class="language-nil" data-lang="nil">heysnarl.exe “register?app-sig=app/emacs&amp;title=Emacs Org-Mode&amp;icon=C:\Program Files\full phat\Snarl\etc\icons\emacs.png”
-</code></pre><p>Here, app/emacs is the application signature used by ToDoChiKu, and the icon is the path to any icon you prefer. I chose that particular one. Once Emacs is registered, it should appear on the list of applications within Snarl. You can also test whether messages are displayed correctly:</p>
-<pre tabindex="0"><code class="language-nil" data-lang="nil">heysnarl.exe “notify?app-sig=app/emacs&amp;title=Simple test&amp;text=Hello World!”
-</code></pre><p>Now that we have Snarl functioning, let’s return to Emacs. To complete the ToDoChiKu configuration, we need to instruct org-mode to use ToDoChiKu as the notification tool with the following code:</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-lisp" data-lang="lisp"><span class="line"><span class="cl"><span class="p">(</span><span class="k">setq</span>
-</span></span><span class="line"><span class="cl">  <span class="nv">todochiku-command</span> <span class="s">&#34;C:/Program Files/full phat/Snarl/tools/heysnarl.exe&#34;</span>
-</span></span><span class="line"><span class="cl">  <span class="nv">org-show-notification-handler</span> <span class="o">&#39;</span><span class="p">(</span><span class="nb">lambda</span> <span class="p">(</span><span class="nv">notification</span><span class="p">)</span>
-</span></span><span class="line"><span class="cl">                                   <span class="p">(</span><span class="nv">todochiku-message</span> <span class="s">&#34;org-mode notification&#34;</span> <span class="nv">notification</span> <span class="p">(</span><span class="nv">todochiku-icon</span> <span class="ss">&#39;emacs</span><span class="p">))))</span>
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl"><span class="p">(</span><span class="nf">require</span> <span class="ss">&#39;todochiku</span><span class="p">)</span>
-</span></span></code></pre></div><p>Please note that you should require ‘todochiku after setting up the todochiku-command. Otherwise, you might encounter a “respawn process” error the next time you start Emacs.</p>
-<p>Assuming ToDoChiKu is functioning correctly (you can verify this in your <em>scratch</em> buffer by evaluating something like <code>(todochiku-message &quot;Simple test&quot; &quot;Hello World&quot; nil)</code>), we now need to enable appointments:</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-lisp" data-lang="lisp"><span class="line"><span class="cl"><span class="p">(</span><span class="k">setq</span>
-</span></span><span class="line"><span class="cl">  <span class="nv">appt-activate</span> <span class="mi">1</span>
-</span></span><span class="line"><span class="cl">  <span class="nv">appt-message-warning-time</span> <span class="mi">15</span>
-</span></span><span class="line"><span class="cl">  <span class="nv">appt-display-mode-line</span> <span class="no">t</span>
-</span></span><span class="line"><span class="cl">  <span class="nv">appt-display-format</span> <span class="ss">&#39;window</span><span class="p">)</span>
-</span></span></code></pre></div><p>With these settings, appointments will be displayed in two ways: in your mode-line and in a separate popup. By default, ToDoChiKu overrides appt-disp-window-function, redirecting all messages to the Snarl process, so no additional action is needed on your part.</p>
-<p>Now it&rsquo;s time for a final test. Create an appointment in your org-mode and wait&hellip;</p>
-<figure><img src="/images/get_notified_2.png">
-</figure>
-
-]]></content>
+<p>This is end of the Gnus story, but as you probably noticed it&rsquo;s only the humble introduction of that beast. I hope it encouraged you to further researches.</p>]]></content>
         </item>
         
         <item>
@@ -519,20 +412,9 @@ Emacs*font: DejaVu Sans Mono-9
             <pubDate>Mon, 02 Jan 2012 10:20:00 +0100</pubDate>
             
             <guid>https://blog.bitside.pl/posts/world-of-bookmarks/</guid>
-            <description>&lt;p&gt;Vanilla Emacs bookmarks are for lhamas. Real octopodes use bookmark+ which enhances well known bookmarking in the way you didn&amp;rsquo;t even imagine. As the wiki page states:&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;Richer bookmarks. They record more. They are more accurate.&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;Here are some key features available to us for free:&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Bookmark tagging: similar to Delicious, you can use tags for sorting and filtering your bookmarks.&lt;/li&gt;
-&lt;li&gt;Usage statistics: sort and filter your bookmarks based on how frequently they are used.&lt;/li&gt;
-&lt;li&gt;Function, sequence, and variable-list bookmarking: While it may sound unusual, you can bookmark (and later invoke) a simple function or save/restore the value of a specific variable. If you find this too basic, you can combine various bookmarks into a sequence, which can be restored (or evaluated) by simply selecting the corresponding sequence bookmark.&lt;/li&gt;
-&lt;li&gt;Region bookmarking: You can bookmark a region that becomes active whenever you select the associated bookmark.&lt;/li&gt;
-&lt;li&gt;Improved relocation: According to the documentation, bookmarks+ are better at tracking their assigned locations in a more intelligent manner.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Now, turning to bookmark types. In addition to the function, sequence, and variable-list bookmarks mentioned earlier, bookmark+ introduces several additional types:&lt;/p&gt;</description>
-            <content type="html"><![CDATA[<p>Vanilla Emacs bookmarks are for lhamas. Real octopodes use bookmark+ which enhances well known bookmarking in the way you didn&rsquo;t even imagine. As the wiki page states:</p>
+            <description>&lt;p&gt;Vanilla Emacs bookmarks are for lhamas. Real octopodes use bookmark+ which enhances well known bookmarking in the way you didn&amp;rsquo;t even imagine.&lt;/p&gt;</description>
+            <content type="html"><![CDATA[<p>Vanilla Emacs bookmarks are for lhamas. Real octopodes use bookmark+ which enhances well known bookmarking in the way you didn&rsquo;t even imagine.</p>
+<p>As the wiki page states:</p>
 <blockquote>
 <p>Richer bookmarks. They record more. They are more accurate.</p>
 </blockquote>
@@ -564,8 +446,7 @@ Emacs*font: DejaVu Sans Mono-9
 <p>As autonamed bookmarks bacame part of my life, I wanted to jump between them in fastest possible way. This is why I reused meta-shift up and down keys:</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-lisp" data-lang="lisp"><span class="line"><span class="cl"><span class="p">(</span><span class="nv">global-set-key</span> <span class="nv">[</span><span class="p">(</span><span class="nv">M-S-down</span><span class="p">)</span><span class="nv">]</span> <span class="ss">&#39;bmkp-next-bookmark-this-file</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">(</span><span class="nv">global-set-key</span> <span class="nv">[</span><span class="p">(</span><span class="nv">M-S-up</span><span class="p">)</span><span class="nv">]</span>   <span class="ss">&#39;bmkp-previous-bookmark-this-file</span><span class="p">)</span>
-</span></span></code></pre></div><p>This post covers only the top of bookmark+ iceberg. I highly recommend reading the emacs wiki and going deeper into secret world of bookmarks :)</p>
-]]></content>
+</span></span></code></pre></div><p>This post covers only the top of bookmark+ iceberg. I highly recommend reading the emacs wiki and going deeper into secret world of bookmarks :)</p>]]></content>
         </item>
         
         <item>
@@ -574,14 +455,11 @@ Emacs*font: DejaVu Sans Mono-9
             <pubDate>Fri, 16 Dec 2011 22:10:00 +0100</pubDate>
             
             <guid>https://blog.bitside.pl/posts/interactive-search-rediscovered/</guid>
-            <description>&lt;p&gt;Here&amp;rsquo;s a helpful tip I discovered while searching interactively (using &lt;code&gt;C-s&lt;/code&gt;).&lt;/p&gt;
-&lt;p&gt;If you want to see all occurrences of your current search term, press &lt;code&gt;M-s o&lt;/code&gt;. This will open a new buffer listing all the relevant instances. You can also conveniently extend your search by selecting additional words with &lt;code&gt;C-w&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;By using the sequence &lt;code&gt;C-s C-w C-w M-s o&lt;/code&gt;, you can select two words starting from the current cursor position and view all their occurrences in the current buffer.&lt;/p&gt;</description>
+            <description>&lt;p&gt;Here&amp;rsquo;s a helpful tip I discovered while searching interactively (using &lt;code&gt;C-s&lt;/code&gt;).&lt;/p&gt;</description>
             <content type="html"><![CDATA[<p>Here&rsquo;s a helpful tip I discovered while searching interactively (using <code>C-s</code>).</p>
 <p>If you want to see all occurrences of your current search term, press <code>M-s o</code>. This will open a new buffer listing all the relevant instances. You can also conveniently extend your search by selecting additional words with <code>C-w</code>.</p>
 <p>By using the sequence <code>C-s C-w C-w M-s o</code>, you can select two words starting from the current cursor position and view all their occurrences in the current buffer.</p>
-<p>A fantastic way to streamline this process is by utilizing the &lsquo;anything&rsquo; functionality. Try using anything-occur, and you might be amazed by the results!</p>
-]]></content>
+<p>A fantastic way to streamline this process is by utilizing the &lsquo;anything&rsquo; functionality. Try using anything-occur, and you might be amazed by the results!</p>]]></content>
         </item>
         
         <item>
@@ -603,8 +481,7 @@ Emacs*font: DejaVu Sans Mono-9
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-lisp" data-lang="lisp"><span class="line"><span class="cl"><span class="p">(</span><span class="nf">require</span> <span class="ss">&#39;browse-kill-ring</span><span class="p">)</span>
 </span></span></code></pre></div><p>You can then use it anytime by invoking <code>M-x browse-kill-ring</code>.</p>
 <p>To quickly move between items in your history, utilize the keyboard shortcuts &rsquo;n&rsquo; for next and &lsquo;p&rsquo; for previous.</p>
-<p>But the true excitement begins when you discover <a href="http://www.emacswiki.org/emacs/Anything">Anything</a>. Install it alongside <a href="http://www.emacswiki.org/emacs/anything-config.el">anything-config</a> and enjoy the fantastic <code>anything-show-kill-ring</code>.</p>
-]]></content>
+<p>But the true excitement begins when you discover <a href="http://www.emacswiki.org/emacs/Anything">Anything</a>. Install it alongside <a href="http://www.emacswiki.org/emacs/anything-config.el">anything-config</a> and enjoy the fantastic <code>anything-show-kill-ring</code>.</p>]]></content>
         </item>
         
     </channel>
